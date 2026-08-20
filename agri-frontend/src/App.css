@@ -1,0 +1,233 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-family);
+  background: linear-gradient(180deg, #f9fcfa 0%, #f3faf6 100%);
+  min-height: 100vh;
+  color: var(--text-primary);
+}
+
+.app-container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: var(--space-xl) var(--space-sm);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: var(--space-lg);
+  background: var(--color-bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.title {
+  font-weight: var(--weight-bold);
+  font-size: var(--text-3xl);
+  margin-bottom: var(--space-2xs);
+  color: var(--text-primary);
+}
+
+.wallet-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2xs);
+}
+
+.wallet-status {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.wallet-status b {
+  color: var(--primary-green);
+}
+
+.error-message {
+  background: #fdeeed;
+  border: 1px solid #f4c9c6;
+  border-radius: var(--radius-sm);
+  padding: var(--space-sm);
+  margin: var(--space-sm) 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
+
+.error-message p {
+  margin: 0;
+  color: var(--accent-red);
+  font-weight: var(--weight-medium);
+  font-size: var(--text-sm);
+}
+
+.dismiss-error {
+  background: #ef9a9a !important;
+  color: #7f1d1d !important;
+}
+
+.connection-prompt,
+.apply-role-container {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: var(--space-lg);
+  background: var(--color-bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.apply-role {
+  text-align: left;
+}
+
+.apply-role h3 {
+  margin: 0 0 var(--space-md) 0;
+  color: var(--text-primary);
+  font-size: var(--text-2xl);
+}
+
+.form-group {
+  margin-bottom: var(--space-sm);
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: var(--space-3xs);
+  font-weight: var(--weight-medium);
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+input,
+select,
+.role-select,
+.form-input {
+  width: 100% !important;
+  padding: 0.72rem 0.9rem !important;
+  border: 1px solid var(--border-color) !important;
+  border-radius: var(--radius-sm) !important;
+  font-size: var(--text-sm) !important;
+  background: #ffffff !important;
+  color: var(--text-primary) !important;
+  box-sizing: border-box !important;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+input:focus,
+select:focus,
+.role-select:focus,
+.form-input:focus {
+  outline: none !important;
+  border-color: var(--primary-green-light) !important;
+  box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.14) !important;
+}
+
+button,
+.btn-primary,
+.submit-button,
+.connect-button {
+  background: var(--color-primary) !important;
+  color: #ffffff !important;
+  border: none !important;
+  border-radius: var(--radius-sm) !important;
+  padding: 0.72rem 1.1rem !important;
+  font-size: var(--text-sm) !important;
+  font-weight: var(--weight-semibold) !important;
+  transition: all 0.2s ease !important;
+}
+
+button:hover:not(:disabled),
+.btn-primary:hover:not(:disabled),
+.submit-button:hover:not(:disabled),
+.connect-button:hover:not(:disabled) {
+  background: var(--color-primary-hover) !important;
+  transform: translateY(-1px);
+}
+
+button:disabled,
+.btn-primary:disabled,
+.submit-button:disabled {
+  background: #b8c8c0 !important;
+  color: #f9fffc !important;
+  cursor: not-allowed !important;
+  opacity: 0.9 !important;
+}
+
+.address,
+.note {
+  color: var(--text-secondary);
+}
+
+/* Shared reusable classes for dashboard harmonization */
+.card {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-md);
+  box-shadow: var(--shadow-card);
+}
+
+.btn-secondary {
+  background: var(--color-primary-light) !important;
+  color: var(--color-primary-hover) !important;
+}
+
+.badge {
+  background: var(--color-primary-light);
+  color: var(--color-primary-hover);
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: var(--text-xs);
+  font-weight: var(--weight-medium);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--space-md);
+}
+
+.section-title {
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-bold);
+  color: var(--primary-green);
+  margin-bottom: var(--space-md);
+}
+
+/* Validity / Expiry badges (frontend-only feature) */
+.badges-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2xs);
+}
+
+.expiry-badge {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: var(--text-xs);
+  font-weight: var(--weight-medium);
+}
+
+.expiry-badge.expired {
+  background: #fdeeed;
+  color: #b91c1c;
+  border: 1px solid #f4c9c6;
+}
+
+.expiry-badge.expiring {
+  background: #fef3c7;
+  color: #b45309;
+  border: 1px solid #fcd34d;
+}
+
+.expiry-date {
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}
